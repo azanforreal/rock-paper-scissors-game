@@ -1,0 +1,117 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.2s ease;
+}
+
+body {
+  background: linear-gradient(135deg, #000427, #0b0e3f);
+  color: #DAE2DF;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+h1 {
+  color: #DAE2DF;
+  background-color: #000427;
+  height: 5rem;
+  line-height: 5rem;
+  font-size: 2.8rem;
+  width: 100%;
+  box-shadow: 0 2px 12px rgba(255, 255, 255, 0.05);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+
+.choice {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 5rem;
+}
+
+.cho {
+  height: 165px;
+  width: 165px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+}
+
+.cho:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+  opacity: 0.9;
+}
+
+
+img {
+  height: 140px;
+  width: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid transparent;
+}
+
+.cho:hover img {
+  border: 3px solid #DAE2DF;
+}
+
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.8rem;
+  gap: 5rem;
+  margin-top: 4rem;
+}
+
+.score {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.5rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+#p1, #p2 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+
+.msg {
+  background: #000427;
+  font-size: 2.2rem;
+  color: #DAE2DF;
+  display: inline-block;
+  margin-top: 3rem;
+  padding: 1rem 3rem;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+  min-width: 300px;
+}
+
+
+.win {
+  background-color: #16a34a;
+}
+.lose {
+  background-color: #dc2626;
+}
+.draw {
+  background-color: #1d4ed8;
+}
